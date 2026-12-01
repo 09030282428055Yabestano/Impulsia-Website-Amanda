@@ -1,0 +1,6 @@
+{
+  "name": "IMPULSIA — Impulse and Momentum Learning",
+  "description": "Platform pembelajaran fisika adaptif dan interaktif untuk materi Impuls, Momentum, Hukum Kekekalan Momentum, dan Tumbukan dengan asisten AI, simulasi PhET, kuis interaktif, dan manajemen kelas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
